@@ -1,0 +1,13 @@
+build/
+out/
+.vs/
+CMakeSettings.json
+*.exe
+*.obj
+*.pdb
+banka_veri.txt
+banka_veri.txt.tmp
+
+# Raporlar depoya eklenmez, ayrica teslim edilir
+rapor/
+*.docx
